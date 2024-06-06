@@ -4,7 +4,7 @@ Every mention of "API" refers to the MangaDex API.
 ## New mangas  
 To download a new manga, the user will click on the Download a Manga button. This will hide the main menu form and open the downloader, which will have all controls locked except for the link TextBox and the search Button. The program expects the user to paste (or write) in the MangaDex link to the manga to be downloaded, then click the search Button.  
 
-A typical (and valid) MangaDex link has the following structure: "https://mangadex.org/title/MANGA-ID/MANGA-TITLE?"  
+A typical (and valid) MangaDex link has the following structure: `https://mangadex.org/title/MANGA-ID/MANGA-TITLE (OPTIONAL)`  
 The search button will first validate the link by doing several checks:  
 1. Is the TextBox empty?  
 2. Is the domain correct? - "mangadex.org" in the correct part of the link  
