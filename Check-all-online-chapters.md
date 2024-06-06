@@ -1,0 +1,5 @@
+The Check All Online Chapters button will open a new form and call the MangaDex API for each manga marked as Ongoing (regardless of whether they are ongoing or not on MangaDex).  
+
+The progress bar indicates the progress (but will be a bit behind real progress, Windows issue). Once it finishes, the program will display an ordered list of each manga in order of the number of new chapters found. There are also two possible error statuses:  
+- "Please check book link!" occurs when the chapter number found on MangaDex is *behind* the set Last chapter. This usually indicates the link set is wrong, however it could also indicate that the Last chapter is set wrongly  
+- "Error!" occurs when there is any other type of issue. Most commonly the link will be missing altogether or the wrong format, or some other issue with it. It could also be that the API could not be contacted, or some other error occured
