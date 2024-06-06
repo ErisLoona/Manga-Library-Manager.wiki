@@ -8,5 +8,6 @@
 	- [The three buttons]()  
 - [Check all online chapters]()  
 - [The filter system]()  
+- [The settings]()
 
 ## [Credits]()
