@@ -1,4 +1,3 @@
-# Credits
 Huge thanks to [MangaDex.org](https://mangadex.org/) for their API and the [API Documentation](https://api.mangadex.org/docs/).  
 All the coding was done by me, with some help from a friend and various online forums.  
 
