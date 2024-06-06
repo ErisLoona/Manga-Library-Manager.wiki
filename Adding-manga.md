@@ -10,4 +10,4 @@ This button allows the user to select a folder instead. It will scan it and all 
 
 The program will refuse to add a duplicate manga regardless of which way is used. For `.epub` files the file name itself is irrelevant, the program reads the `content.opf` file to get the title, whereas for `.cbz` files the file name is taken as the title. For `.epub` files the program will check the root of the archive and the `/OEBPS/` path for the `content.opf` file, failing if it's not found in one of those two locations.  
 
-Once a manga has been added, all of its attributes are empty and the ongoing status is assumed false. Please see the [Manga description panel]() entry for details on how the attributes are automatically obtained.
+Once a manga has been added, all of its attributes are empty and the ongoing status is assumed false. Please see the [Manga description panel](https://github.com/ErisLoona/Manga-Library-Manager/wiki/The-manga-description-panel) entry for details on how the attributes are automatically obtained.
