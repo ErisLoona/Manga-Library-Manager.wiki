@@ -20,6 +20,9 @@ If you have issues with downloading a manga that you know *should* be available 
 ## Show warning CheckBox  
 This allows the user to disable the warning that appears every time they select an entry for which the file no longer exists.  
 
+## Check for updates CheckBox  
+This allows the user to enable or disable checking for updates. The program checks for a new version every time it's started.  
+
 ## Import Library  
 If the program fails to save the library for any reason, it will offer all the library data to the user. That data can later be used to import the Library. Similarly a user can just get that data directly from the `.json` file the program generates, specifically the content (*as an array, so copy the `[]` as well*) of the "Library" node.  
 
