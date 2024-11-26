@@ -6,4 +6,5 @@ I used some icons from Flaticon:
 - [Plus icons created by Fuzzee - Flaticon](https://www.flaticon.com/free-icons/plus)  
 - [Cog icons created by Dave Gandy - Flaticon](https://www.flaticon.com/free-icons/cog)  
 - [Reset icons created by inkubators - Flaticon](https://www.flaticon.com/free-icons/reset)  
-- [Export icons created by Job Moon - Flaticon](https://www.flaticon.com/free-icons/export)
+- [Export icons created by Job Moon - Flaticon](https://www.flaticon.com/free-icons/export)  
+- [Storytelling icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/storytelling)
