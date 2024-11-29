@@ -1,4 +1,5 @@
 # Wiki
+- [MangaDex Library](https://github.com/ErisLoona/Manga-Library-Manager/wiki/MangaDex-Library)  
 - [The downloader](https://github.com/ErisLoona/Manga-Library-Manager/wiki/The-downloader)  
 - [Adding manga](https://github.com/ErisLoona/Manga-Library-Manager/wiki/Adding-manga)  
 - [The manga description panel](https://github.com/ErisLoona/Manga-Library-Manager/wiki/The-manga-description-panel)  
